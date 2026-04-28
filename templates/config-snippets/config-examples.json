@@ -1,0 +1,67 @@
+# Nanobot Config Snippets
+
+## Telegram Channel (TTS)
+
+```json
+{
+  "channels": {
+    "telegram_tts": {
+      "enabled": true,
+      "token": "${TELEGRAM_BOT_TOKEN}",
+      "chat_id": "{{CHAT_ID}}"
+    }
+  }
+}
+```
+
+## WebSocket Channel (WebUI)
+
+```json
+{
+  "channels": {
+    "websocket": {
+      "enabled": true,
+      "host": "127.0.0.1",
+      "port": 8765
+    }
+  }
+}
+```
+
+## LLM Provider (OpenRouter)
+
+```json
+{
+  "llm": {
+    "provider": "openrouter",
+    "model": "{{MODEL_NAME}}",
+    "api_key_env": "OPENROUTER_API_KEY"
+  }
+}
+```
+
+## Workspace
+
+```json
+{
+  "workspace": "<WORKSPACE>"
+}
+```
+
+## Email Channel (IMAP/SMTP)
+
+```json
+{
+  "channels": {
+    "email": {
+      "enabled": true,
+      "imap_host": "{{IMAP_HOST}}",
+      "imap_port": 993,
+      "smtp_host": "{{SMTP_HOST}}",
+      "smtp_port": 587,
+      "username_env": "EMAIL_USERNAME",
+      "password_env": "EMAIL_PASSWORD"
+    }
+  }
+}
+```

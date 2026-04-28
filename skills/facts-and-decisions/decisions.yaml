@@ -1,0 +1,5 @@
+# Example decisions file — replace with your own data
+- topic: tech_stack
+  decision: Use Python for backend
+  rationale_short: Team familiarity and ecosystem
+  updated_at: 2026-01-01

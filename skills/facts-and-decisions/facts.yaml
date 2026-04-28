@@ -1,0 +1,5 @@
+# Example facts file — replace with your own data
+- key: project_name
+  value: My Agent Project
+  scope: max
+  updated_at: 2026-01-01

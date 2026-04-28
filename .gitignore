@@ -1,0 +1,39 @@
+# Secrets & runtime data
+.env
+.secrets/
+*.env
+
+# Runtime state
+state/
+sessions/
+mail/
+cron/
+logs/
+backups/
+cost-tracking/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Backups
+*.bak*
+*.tmp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Nanobot runtime
+*.jsonl
+jobs.json
+last-mail.json
+poller-state.json
+*-processed-uids.json
